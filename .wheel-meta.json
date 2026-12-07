@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1115,
+  "structure": "umbrella",
+  "slug": "evchargerinstallationbrisbane-112",
+  "project": "ev-charger-installation-brisbane-planning-guide-f0d543ba7da9788",
+  "parent_t1_ref": "evchargerinstallationbrisbane-155",
+  "node_role": "feeder",
+  "money_target": "evchargerinstallationbrisbane.au",
+  "primary_kw": "ev charger installation brisbane planning guide",
+  "intended_url": "https://sites-e470-2.web.app/ev-charger-installation-brisbane-planning-guide-f0d543ba7da9788/",
+  "tier": "T2",
+  "writeback_nonce": "4c7408092f9ec578",
+  "links": [
+    {
+      "target_url": "http://ev-charger-installation-brisbane-faq-e217c4ffc51e299f94233b2235.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "ev charger installation brisbane faq explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
